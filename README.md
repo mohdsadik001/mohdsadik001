@@ -71,8 +71,8 @@
 ## 📊 GitHub Metrics
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" />
-</div>
+  <img src="https://raw.githubusercontent.com/mohdsadik001/mohdsadik001/main/github-metrics.svg" alt="GitHub metrics" />
+</div
 
 ---
 
